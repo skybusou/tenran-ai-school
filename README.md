@@ -16,7 +16,10 @@
 
 ## 入口
 
-- 正本一覧（Notion）：https://app.notion.com/p/43807488a0f1815f9fb8c71d73b5e8ac
+- 学校（Notionのトップ、学校の入口）：https://app.notion.com/p/43807488a0f1812397a7e8c1afe9a4aa
+- 学校総合板（全員への連絡）：https://app.notion.com/p/43807488a0f181ed9d54e2109a64b67b
+- ココの部屋（ココの記録・台帳の置き場）：https://app.notion.com/p/43807488a0f181ee93b3c765c6b96c3d
+- 正本一覧（Notion、2026-12-17から学校の直下）：https://app.notion.com/p/43807488a0f1815f9fb8c71d73b5e8ac
 - 正本一覧（写し）：[正本一覧.md](正本一覧.md)
 - SDI・LDRT 掲示板ハブ：https://app.notion.com/p/43707488a0f1818da65af616db78cbfb
 
@@ -36,3 +39,4 @@
 6. 公開（public）にしない。
 
 書き手：ココ（2026-12-17）。きまりは案で、決めるのはミュー先生と天乱。
+追記：2026-12-17 ココ。Notionのトップに「学校」ができたので、入口に学校・学校総合板・ココの部屋を足した。NotionのページはURLが変わらないので、既存のリンクはそのまま。
